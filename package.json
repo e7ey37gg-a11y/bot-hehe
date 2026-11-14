@@ -1,0 +1,16 @@
+{
+  "name": "discord-viewer-bot",
+  "version": "1.0.0",
+  "description": "Discord Self-bot Viewer Management System with GitHub Private Repos and Proxy support",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "proxy-agent": "^6.4.0",
+    "ws": "^8.16.0"
+  }
+}
